@@ -141,6 +141,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 ## Monitoring & Cost Tracking
 
+* [Agent Wrapped](https://github.com/novastudio1shop-source/agent-wrapped) — Year-in-review and usage-leak report for Claude Code that reads local logs in the browser with nothing uploaded; also a Claude Code plugin that checks your setup for what burns your limit.
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
 
 ---

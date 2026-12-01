@@ -26,7 +26,6 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [Extensions & Plugins](#extensions--plugins)
 * [Desktop & Local Apps](#desktop--local-apps)
 * [CLI Tools](#cli-tools)
-* [Coding Agent Plans](#coding-agent-plans)
 * [AI-Driven Task Management](#ai-driven-task-management)
 * [Monitoring & Cost Tracking](#monitoring--cost-tracking)
 * [Project Documentation](#project-documentation)
@@ -129,12 +128,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [Bernstein](https://github.com/chernistry/bernstein) — Deterministic orchestrator for vibe coding at scale. Spawns parallel AI coding agents from a single goal, verifies with tests, auto-commits.
 * [sober-coding](https://github.com/voidborne-d/sober-coding) — Vibe code quality analyzer. 27 checks across security, architecture, duplication, error handling, dependencies, testing, and dead code. Language-agnostic with fix suggestions and CI mode.
 * [VibeGrid](https://github.com/jcanizalez/vibegrid) — Multi-agent terminal manager with task queues, workflow automation, and inline diff review.
-
----
-
-## Coding Agent Plans
-
-* [dl.new](https://dl.new/?utm_source=awesome-vibe-coding-org&utm_medium=listing&utm_campaign=growth-46) — Flat-rate plan that runs coding agents such as Claude Code, OpenCode and Cline on DeepSeek V4.1 Flash and Kimi K3.1 with one key.
+* [dl.new](https://dl.new) — Flat-rate plan that runs coding agents like Claude Code, OpenCode and Cline on DeepSeek and Kimi, with one key and a one-line install.
 
 ---
 

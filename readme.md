@@ -135,6 +135,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 * [Boomerang Tasks](https://docs.roocode.com/features/boomerang-tasks) — Automatically turns big ideas into task queues.
 * [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) — Compatible with popular AI IDEs, breaks down work into subtasks.
+* [magi_pact](https://github.com/Ethan-da-Tech-Wizard/magi_pact) — File-based coordination for multi-human, multi-agent AI coding across Claude Code, Codex, Gemini CLI, Cursor, and local LLMs using Python stdlib only.
 * [agent-hub](https://github.com/Dominic789654/agent-hub) — Local-first multitask board for routing, sequencing, and observing repo-local coding agents across projects.
 
 ---

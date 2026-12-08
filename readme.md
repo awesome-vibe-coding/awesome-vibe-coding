@@ -82,6 +82,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 * [VibeCode](https://www.vibecodeapp.com/) — A mobile-first app creator powered by AI.
 * [IM.codes](https://github.com/im4codes/imcodes) — Mobile/web control layer for Claude Code, Codex, Gemini CLI, and other terminal-based coding agents.
+* [Bappfy](https://bappfy.com/) — AI mobile app builder that turns a prompt or a store link into a real iOS and Android app, ready for the App Store and Google Play.
 
 ---
 

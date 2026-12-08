@@ -104,6 +104,8 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 ---
 
+* [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) — Coding-agent skill pack for non-engineers: a Define/Plan/Build/Verify loop, stakes tiers, and behavioural tests that refuse to ship past a failed check.
+
 ## Desktop & Local Apps
 
 * [Dyad](https://www.dyad.sh/) — A lightweight, local platform for creating AI-driven apps without depending on the cloud.

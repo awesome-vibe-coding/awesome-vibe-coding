@@ -102,6 +102,8 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [Mysti](https://github.com/DeepMyst/Mysti) - Multi-agent AI coding assistant for VS Code with brainstorm mode. Supports Claude Code, Codex, Gemini, Cline, and GitHub Copilot.
 * [AgentLint](https://github.com/0xmariowu/AgentLint) — 33 evidence-backed checks for AI-friendly repos — file structure, instruction quality, build setup, session continuity, security posture. Claude Code plugin.
 
+* [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — Open-source (MIT) Claude Code plugin, Agent Skill, and MCP servers for Ed25519 prepaid spend-only virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards with zero crypto-withdrawal endpoints.
+
 ---
 
 ## Desktop & Local Apps

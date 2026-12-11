@@ -108,6 +108,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 * [Dyad](https://www.dyad.sh/) — A lightweight, local platform for creating AI-driven apps without depending on the cloud.
 * [ClaudeCode Launchpad CLI](https://github.com/noambrand/kivun-terminal) — Windows & macOS installer and launcher for Claude Code. 2-minute setup: auto-installs Node.js, Git & Claude Code; adds a live two-line status bar (model, context %, usage limits), desktop shortcut with folder picker, and right-click "Open with ClaudeCode Launchpad CLI" context menu on Windows folders.
+* [Verre](https://github.com/EveningStudy/verre) — Open-source (~14 MB) Rust and Tauri 2 desktop and web client that runs 22 official coding agent CLIs (Claude Code, Codex, Gemini CLI, DeepSeek, OpenCode) in one window with zero prompt injection, raw JSON wire logs, and LAN/Tailscale mobile approvals.
 
 ---
 

@@ -87,6 +87,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 ## Extensions & Plugins
 
+* [500Toolbox Cursor Plugin](https://github.com/roxprojects043-crypto/500toolbox-cursor-plugin) - Public wrapper that connects Cursor and other coding agents to the 500Toolbox hosted MCP server with 30 free utility tools.
 * [Cline](https://cline.bot/) — Connects to your CLI and editor, interprets natural commands.
 * [Roo Code](https://github.com/RooVetGit/Roo-Code) — An enhanced version of Cline.
 * [avante.nvim](https://github.com/yetone/avante.nvim) — Neovim integration modeled after Cursor’s AI features.

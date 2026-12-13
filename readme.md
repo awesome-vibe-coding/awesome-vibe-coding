@@ -131,6 +131,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 ---
 
+- [isitcooked](https://github.com/ukraine/isitcooked) — Zero-dependency CLI and GitHub Action that runs passive pre-launch security checks on a deployed app.
 ## AI-Driven Task Management
 
 * [Boomerang Tasks](https://docs.roocode.com/features/boomerang-tasks) — Automatically turns big ideas into task queues.

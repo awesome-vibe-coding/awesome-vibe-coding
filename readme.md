@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [ClickJoy](https://clickjoy.app) — Browser-local calculator and reference hub that compares 18 AI coding plans, models API vs. subscription break-even costs, converts MCP configs across 6 clients, and indexes `agy` CLI flags.
 
 ---
 

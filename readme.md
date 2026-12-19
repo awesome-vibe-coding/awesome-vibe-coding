@@ -82,6 +82,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 * [VibeCode](https://www.vibecodeapp.com/) — A mobile-first app creator powered by AI.
 * [IM.codes](https://github.com/im4codes/imcodes) — Mobile/web control layer for Claude Code, Codex, Gemini CLI, and other terminal-based coding agents.
+* [codex go](https://github.com/chongyangzhang92-hub/codex-go) — Open-source (Apache-2.0) Android app running native ARM64 Codex CLI directly on your phone alongside an on-device Skydive-class background VirtualDisplay automation engine (1-tap Shizuku/Wireless ADB, live BYOK model switching, zero PC or cloud VM).
 
 ---
 

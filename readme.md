@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [BullModel MCP](https://github.com/BullModel/bullmodel-mcp) — Read-only MIT MCP server comparing live per-model token pricing across 220+ LLMs, simulating budgets, and generating Claude Code, Codex, and OpenCode configs.
 
 ---
 

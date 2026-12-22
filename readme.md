@@ -28,6 +28,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [CLI Tools](#cli-tools)
 * [AI-Driven Task Management](#ai-driven-task-management)
 * [Monitoring & Cost Tracking](#monitoring--cost-tracking)
+* [Security](#security)
 * [Project Documentation](#project-documentation)
 * [Articles & Updates](#articles--updates)
 * [Contributing](#contributing)
@@ -142,6 +143,12 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+
+---
+
+## Security
+
+* [Launchlok](https://launchlok.com) — Free, read-only security check for websites built with AI builders such as Lovable, Bolt and Cursor; reports exposed keys and missing security headers with fixes to paste back into the builder.
 
 ---
 

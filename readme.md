@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Local, zero-dependency Rust CLI that compresses prompts and context, estimates tokens, and tracks a token budget so Claude usage limits last longer.
 
 ---
 

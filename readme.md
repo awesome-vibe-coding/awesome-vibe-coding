@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [DevSecOps Kits](https://kentsmallt.github.io/devsecops-kits/) — Client-side browser suite for AI coding security and token cost estimation, including an MCP config auditor, rules file scanner, and prompt-injection tester.
 
 ---
 

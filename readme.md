@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [T Salon AI Subscription Value Index & Quota Radar](https://www.tsalon.tech/en/reports/ai-subscription-index/) — Free, zero-signup benchmark ranking AI coding plans by API value per dollar with prompt-cache math, live reset countdowns ([WhenReset](https://www.tsalon.tech/en/whenreset/)), and a team seat+token budget calculator.
 
 ---
 

@@ -60,6 +60,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [Firebase Studio](https://studio.firebase.google.com/) — Google's take on agent-driven full-stack development.
 * [Napkins](https://www.napkins.dev/) — Converts mockups or screenshots into working code.
 * [HeroUI Chat](https://heroui.chat/) — Build interfaces without design expertise.
+* [VibUI](https://vibui.dev/?utm_source=awesome_vibe_coding&utm_medium=github&utm_campaign=dec25_launch) — Library of 5,100+ copy-paste UI, full-page, section, and animated background prompts for Claude, Cursor, v0, Lovable, Bolt, and Windsurf.
 * [Rocket.new](https://www.rocket.new/) — Low-code experience for shipping apps.
 * [embedible.io](https://embedible.io/) - AI that transforms your electronics ideas into working projects.
 * [FlyPloy](https://flyploy.com/en) — A modern application deployment platform that simplifies global delivery with one-click deploys, Docker, and Kubernetes support. Ideal for launching AI-assisted applications in seconds.

@@ -49,6 +49,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [Capacity](https://capacity.so/) — Create production-ready web apps in minutes.
 * [CHAI.new](https://chai.new) — Code and deploy AI agents with prompts.
 * [Replit](https://replit.com/) — Type what you want and let the AI construct it.
+* [Founden](https://founden.ai/) - Autonomous company builder that turns a prompt or existing prototype into a hosted site, customer app, PostgreSQL database, Stripe billing, custom-domain email, and back office.
 * [Create](https://www.create.xyz/) — Converts text prompts into usable tools or websites.
 * [Trickle](https://www.trickle.so/) — AI-based visual builder for websites and apps.
 * [Tempo](https://www.tempo.new/) — Build React projects much faster through AI assistance.

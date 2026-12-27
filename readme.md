@@ -141,6 +141,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 ## Monitoring & Cost Tracking
 
+* [AI App Readiness Checker](https://aidevplanner.com/app-readiness-checker) — Free 18-question pre-launch checklist for vibe-coded apps: RLS, secrets, backups, 0-100 readiness score.
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
 
 ---

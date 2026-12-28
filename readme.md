@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [FreeQuota](https://freequota.pages.dev/) — Directory of 628 AI and developer services with verified free tiers, limits, card requirements and expiry, for choosing a $0 stack before costs start.
 
 ---
 

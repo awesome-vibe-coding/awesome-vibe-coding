@@ -82,6 +82,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 * [VibeCode](https://www.vibecodeapp.com/) — A mobile-first app creator powered by AI.
 * [IM.codes](https://github.com/im4codes/imcodes) — Mobile/web control layer for Claude Code, Codex, Gemini CLI, and other terminal-based coding agents.
+* [Wingseat](https://github.com/dante01yoon/wingseat) — Approve what Claude Code and Codex do on your Mac from a phone browser, watch the live screen, and take over or stop the agent.
 
 ---
 

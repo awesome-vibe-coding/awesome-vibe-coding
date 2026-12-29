@@ -141,6 +141,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 ## Monitoring & Cost Tracking
 
+* [Antigravity Resets](https://reset-antigravity.com/) — Open-source real-time tracker for Google Antigravity global Gemini quota resets with verified X Snowflake timestamps, reset cadence statistics, RSS feeds, and email alerts.
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
 
 ---

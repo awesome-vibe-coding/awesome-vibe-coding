@@ -108,6 +108,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 * [Dyad](https://www.dyad.sh/) — A lightweight, local platform for creating AI-driven apps without depending on the cloud.
 * [ClaudeCode Launchpad CLI](https://github.com/noambrand/kivun-terminal) — Windows & macOS installer and launcher for Claude Code. 2-minute setup: auto-installs Node.js, Git & Claude Code; adds a live two-line status bar (model, context %, usage limits), desktop shortcut with folder picker, and right-click "Open with ClaudeCode Launchpad CLI" context menu on Windows folders.
+* [Niobium](https://github.com/niobiumhq/windows) - Free, open-source Windows app (MIT) that keeps shared project memory for AI coding agents (Claude Code, Codex, Antigravity, Cursor, Copilot, Gemini CLI) in plain Markdown files inside your repo.
 
 ---
 

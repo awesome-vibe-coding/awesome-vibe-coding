@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [TheRouter](https://therouter.ai) — AI gateway with request-level cost tracking, TTFT/tok/s observability, per-key spend caps, automatic failover, HK edge routing (`hk-api.therouter.ai`), and a `$1,000/mo` free BYOK allowance for Cursor and Claude Code.
 
 ---
 

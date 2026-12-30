@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [ward](https://github.com/whereisdw/ward) — Read-only Rust CLI that audits local Claude Code and Codex session logs for secret-file reads, masked credential leaks, destructive commands, and network/external calls with zero network calls and zero telemetry.
 
 ---
 

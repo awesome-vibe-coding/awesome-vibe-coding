@@ -142,6 +142,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Monitoring & Cost Tracking
 
 * [Budi](https://github.com/siropkin/budi) — Local-first cost analytics for AI coding agents. Tracks token usage and spend across Claude Code and Cursor.
+* [Caomei API](https://caomei-api.com/) — Drop-in Anthropic- and OpenAI-compatible API gateway for Claude Code, Cursor, and Cline with per-key spend limits, prompt-cache discounts, ~10%–17% of list token rates, and $1 free trial credit.
 
 ---
 

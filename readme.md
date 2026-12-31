@@ -10,6 +10,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 
 
 ----
+- [Duomika](https://duomika.com) ([Remote MCP](https://github.com/shijie617/duomika-mcp)) — 100% ad-free hosting & playable arcade for vibe-coded HTML5 games, interactive toys, and simulators (610+ builds), with a Streamable HTTP MCP v1.3.0 server for one-prompt publishing & hot-patching from Claude Code, Cursor, Codex, and Windsurf.
 
  **Reach thousands of developers building with AI by sponsoring this list, our [newsletter](https://aifordevelopers.substack.com/) and [AI For Developers](https://aifordevelopers.org/). Contact us at [aifordevelopers.org/advertise](https://aifordevelopers.org/advertise)**
 

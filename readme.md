@@ -70,6 +70,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ---
 
 ## Editors and IDEs
+- [CodeForge 10](https://codeforge10.com) — Local multi-model consensus coding studio with voice/sketch input, live GUI preview, and MCP integration.
 
 * [Windsurf](https://codeium.com/windsurf) — AI-focused development environment by Codeium.
 * [Cursor](https://www.cursor.com/) — One of the most advanced AI-first code editors.
